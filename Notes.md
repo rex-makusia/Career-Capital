@@ -385,7 +385,7 @@ The four rules work synergistically:
 4. **Rule #4**: Develop a mission once you have the career capital to see opportunities at the cutting edge
 
 ### The Working Life Formula
-**Career Capital â†’ Control + Mission â†’ Passion**
+**Career Capital = Control + Mission + Passion**
 
 ### Key Takeaways for Implementation
 - **Start with skill development**: Focus on becoming excellent at something valuable
